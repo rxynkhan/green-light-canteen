@@ -5,3 +5,248 @@
 [hidden]{display:none!important}
 
 .food-image{aspect-ratio:1/1}.auth-photo{width:min(100%,300px);height:auto;aspect-ratio:1/1}
+
+/* Green Light visual identity: campus edition. Local, OFL-licensed type. */
+@font-face{font-family:"DM Sans";src:url("assets/fonts/dm-sans-regular.woff") format("woff");font-weight:400 599;font-display:swap}
+@font-face{font-family:"DM Sans";src:url("assets/fonts/dm-sans-bold.woff") format("woff");font-weight:600 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("assets/fonts/space-grotesk-bold.woff") format("woff");font-weight:600 900;font-display:swap}
+:root{
+ --ink:#23261f;--muted:#74796b;--bg:#f7f7ef;--paper:#fffefa;--line:#dedfd3;
+ --green:#283529;--green2:#3c4d38;--soft:#e8efd7;--lime:#d8f15b;--lime-hover:#c5e738;
+ --black:#262a22;--nav:236px;--red:#a43f37;--amber:#836119;
+ font-family:"DM Sans",Arial,sans-serif;font-size:14px;font-synthesis:none
+}
+body{background:var(--bg);color:var(--ink)}
+h1,h2,h3,.wordmark,.price,.stat .value{font-family:"Space Grotesk","DM Sans",Arial,sans-serif}
+h1{font-size:34px;letter-spacing:-1.35px;line-height:1.1}
+h2{font-size:20px;letter-spacing:-.6px;font-weight:700}
+h3{letter-spacing:-.24px}
+button{font-weight:700;border-radius:7px;transition:background .14s,border-color .14s,color .14s}
+button.primary{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+button.primary:hover:not(:disabled){background:var(--lime-hover);border-color:var(--lime-hover)}
+button.secondary{background:transparent;border-color:#d6d9cc;color:var(--ink)}
+button.secondary:hover{border-color:#a2a88e;background:#edf0e4}
+button.danger{color:var(--red);background:transparent;border-color:#dbb8ac}
+button:disabled{opacity:.45}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #748b0d;outline-offset:2px}
+.logo{gap:10px;color:var(--ink);font-weight:700;font-size:22px;letter-spacing:-1.25px}
+.logo .wordmark{line-height:.97;display:block;font-size:22px;white-space:nowrap}
+.wordmark>span{color:#7d981b}
+.logo small{font-family:"DM Sans",Arial,sans-serif;font-size:8px;letter-spacing:1.4px;line-height:1;margin-top:6px;color:#797d71}
+.logo .mark{height:37px;width:27px;border-radius:6px;background:var(--black);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:2px}
+.mark i{width:7px;height:7px;border:1px solid #7c8274;background:#5c6256;border-radius:50%}
+.mark i:last-child{background:var(--lime);border-color:var(--lime)}
+.field{color:var(--ink);font-size:13px;font-weight:700;gap:7px}
+.field input,.field select,.field textarea,.search,.filter{background:var(--paper);border:1px solid #d5d8cb;border-radius:7px;padding:12px 13px;color:var(--ink);font-weight:400}
+.field input::placeholder,.search::placeholder{color:#777c6f}
+.field input[aria-invalid=true]{border-color:var(--red)}
+.error{color:var(--red)}
+.seg{background:#eeefe4;border:1px solid #e0e2d4;border-radius:8px;gap:4px;padding:4px}
+.seg button{border-radius:5px;font-size:13px;min-height:40px;padding:8px 12px;font-weight:700}
+.seg button.active{background:var(--black);color:white;box-shadow:none}
+.local-note{font-size:11px;line-height:1.55;border-color:var(--line);color:#787c70}
+.linkbutton{color:#546c13;text-underline-offset:3px}
+.avatar{background:#e5ecd2;color:#414b25;font-size:12px;border:1px solid #d2dabd;width:35px;height:35px;font-weight:700}
+.status-dot{color:#58634d;font-size:12px;font-weight:700}
+.status-dot:before{background:#789c20;width:8px;height:8px}
+.status-dot.closed:before{background:#b36543}
+#toast{background:var(--black);border-left:4px solid var(--lime);border-radius:7px;color:white;box-shadow:0 12px 28px #20251d26}
+
+/* Sign-in: clear brand panel, contained form, no decorative marketing copy. */
+.auth{grid-template-columns:minmax(320px,47%) 1fr;background:var(--bg)}
+.auth-art{min-height:100vh;background:var(--lime);color:var(--ink);padding:42px;display:flex;gap:36px;overflow:hidden}
+.auth-art .logo{color:var(--ink)}
+.auth-art .logo .wordmark{font-size:29px}
+.auth-art .logo small{color:#536028}
+.auth-art .wordmark>span{color:var(--ink)}
+.auth-art .logo .mark{background:var(--black);width:33px;height:43px}
+.auth-art .mark i{width:8px;height:8px}
+.auth-copy{position:static;margin:0;padding:0;display:flex;flex:1;flex-direction:column;justify-content:center;gap:15px;min-height:0}
+.auth-photo,.has-photos .auth-photo{width:100%;height:clamp(340px,59vh,660px);aspect-ratio:auto;display:block;margin:0;background:#e9e5d7 url("assets/campus-lunch.webp") center center/cover no-repeat;border:0;border-radius:4px}
+.auth-identity{display:flex;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;border-top:1px solid #b9d044;padding-top:13px;letter-spacing:.1px}
+.auth-main{padding:37px 32px;min-height:100vh;background:var(--paper)}
+.auth-card{width:min(100%,420px)}
+.auth-card h1{font-size:38px;letter-spacing:-1.5px;margin-bottom:8px}
+.auth-card>.muted{font-size:14px;color:#727569;margin-bottom:27px}
+.auth-card .form{gap:15px}
+.auth-card .form .seg{margin:0 0 1px}
+.auth-card button[type=submit]{min-height:47px;font-size:14px}
+.auth-card .bottom{margin:19px 0 0}
+.auth-card .local-note{margin-top:26px;padding-top:15px}
+.passwrap button{font-weight:700;color:#677631}
+@media(min-width:1250px){.auth-art{padding:48px 50px}.auth-main{padding:44px 44px}.auth-photo,.has-photos .auth-photo{height:clamp(400px,63vh,700px)}}
+
+/* Student portal: horizontal navigation and warm, menu-first composition. */
+.student-shell{min-height:100vh;display:flex;flex-direction:column}
+.student-topbar{position:sticky;top:0;z-index:8;background:var(--paper);border-bottom:1px solid var(--line)}
+.student-topbar-inner{max-width:1460px;margin:0 auto;min-height:76px;display:flex;align-items:center;gap:32px;padding:0 36px}
+.student-navigation{display:flex;align-self:stretch;align-items:stretch;gap:22px;flex:1}
+.student-navigation button{position:relative;border:0;border-radius:0;padding:0 4px;color:#696e61;display:flex;align-items:center;gap:7px;white-space:nowrap;font-size:13px;font-weight:700;background:transparent}
+.student-navigation button.active{color:var(--ink)}
+.student-navigation button.active:after{content:"";position:absolute;left:2px;right:2px;bottom:0;height:3px;background:#a9c928}
+.student-navigation button:hover{color:var(--ink)}
+.student-navigation .count{background:#e7efcc;color:#546a17;padding:2px 6px;border-radius:12px;font-size:10px}
+.student-actions{display:flex;align-items:center;gap:12px;margin-left:auto}
+.cart-nav{display:flex;align-items:center;gap:8px;white-space:nowrap;background:var(--black);color:white;padding:11px 13px;font-size:13px}
+.cart-nav:hover{background:#3f4737}
+.cart-nav .cart-count{border-radius:4px;background:var(--lime);color:var(--ink);min-width:21px;height:20px;padding:2px 5px;display:grid;place-items:center;font-size:11px}
+.cart-symbol{width:14px;height:11px;border:1.5px solid currentColor;border-radius:2px;position:relative;display:inline-block}
+.cart-symbol:before{content:"";width:6px;height:5px;border:1.5px solid currentColor;border-bottom:0;position:absolute;top:-6px;left:2.5px;border-radius:4px 4px 0 0}
+.student-actions .profile-button{font-weight:700;font-size:12px;padding:0;gap:7px}
+.signout-nav{font-size:12px;font-weight:700;color:#666b5c;padding:7px 0 7px 6px;white-space:nowrap}
+.signout-nav:hover{color:var(--ink)}
+.student-content{width:100%;max-width:1460px;margin:0 auto;flex:1;padding:27px 36px 44px}
+.student-footer{max-width:1460px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:24px 36px}
+.student-footer>span:first-child{font-family:"Space Grotesk","DM Sans",sans-serif;font-size:21px;color:#4a5540;letter-spacing:-1px}
+.menu-feature{display:grid;grid-template-columns:minmax(0,42%) minmax(0,58%);background:var(--lime);border-radius:10px;overflow:hidden;margin-bottom:32px;min-height:228px}
+.feature-copy{padding:27px 32px;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.feature-location{font-size:11px;font-weight:700;display:flex;gap:6px;align-items:center;color:#404b22;margin-bottom:14px}
+.feature-dot{height:7px;width:7px;border-radius:50%;background:#596a21}
+.feature-copy h1{font-size:clamp(38px,4.25vw,67px);letter-spacing:-3px;line-height:1.02;margin:0 0 11px}
+.feature-copy h1 span{color:#718812}
+.feature-copy p{font-size:14px;max-width:340px;color:#414929;line-height:1.48}
+.feature-bottom{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:19px;font-size:12px;color:#414929}
+.feature-status{background:var(--black);color:white;border-radius:4px;padding:6px 9px;font-size:11px;font-weight:700}
+.feature-status.closed{background:#9c422d}
+.feature-photo{background:#dfdacb url("assets/campus-lunch.webp") 65% 54%/cover no-repeat;min-height:230px}
+.menu-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 17px}
+.menu-heading h2{font-size:27px;letter-spacing:-1px}
+.menu-heading>span{font-size:12px;color:var(--muted)}
+.menu-layout{grid-template-columns:minmax(0,1fr) 306px;gap:25px;align-items:start}
+.toolbar{gap:10px;justify-content:space-between;margin-bottom:12px}
+.search{max-width:390px;min-height:43px;border-color:#d5d8ca}
+.filter{min-height:43px;font-size:13px;font-weight:700}
+.categories{margin:0 0 20px;border:none;gap:7px;overflow-x:auto;padding-bottom:3px}
+.categories button{border:1px solid #dce0d0;border-radius:5px;background:transparent;font-weight:700;white-space:nowrap;color:#5b6253;padding:9px 14px;font-size:12px}
+.categories button.active{background:var(--black);color:white;border-color:var(--black)}
+.categories button:hover:not(.active){background:#e9eddc}
+.food-grid{gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.food-card{border:1px solid #dedfd3;background:var(--paper);border-radius:8px;box-shadow:none}
+.food-image{aspect-ratio:4/3;background:#e6e6d7}
+.has-photos .food-image[data-photo]:not([data-photo=""]){background-size:400% 400%}
+.food-body{padding:14px 15px 15px;gap:7px}
+.food-body h3{font-size:17px;font-weight:700;line-height:1.22;color:var(--ink)}
+.food-desc{font-size:12px;color:#73776a;line-height:1.45;min-height:31px}
+.food-meta{font-size:11px;font-weight:400;color:#777c6d}
+.food-meta>span:first-child{font-size:11px}
+.food-bottom{border-top:1px solid #e6e7db;padding-top:10px;gap:5px}
+.price{font-size:19px;letter-spacing:-.55px}
+.food-bottom button{padding:7px 11px;font-size:12px;min-height:33px}
+.fav{border:1px solid #e0e2d5;border-radius:50%;width:28px;height:28px;display:grid;place-items:center;font-family:Arial,sans-serif;font-size:17px;line-height:1;color:#555d4b;padding:0;background:transparent}
+.fav.on{background:#e6efbd;border-color:#d9e5a5;color:#50620c}
+.cart{top:93px;padding:19px;border:1px solid #d6d9ca;border-radius:9px;background:var(--paper);box-shadow:0 6px 18px #26311e08}
+.cart-heading{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);gap:8px}
+.cart-heading h2{margin:0;font-size:20px}
+.cart-heading>span{color:var(--muted);font-size:12px}
+.cart .empty{padding:30px 8px 25px;background:transparent}
+.cart .empty h3{font-size:15px}
+.cart .empty p{font-size:12px}
+.cart-line{padding:13px 0}
+.qty button{background:var(--bg);border-color:#d8ddce}
+.cart-total{font-family:"Space Grotesk","DM Sans",sans-serif;font-size:20px}
+.cart .primary{min-height:43px}
+.empty{background:#fbfbf5;border-color:#d7dbcd;border-radius:8px;color:#6d7465}
+.student-content>.pagehead{padding:9px 0 14px;border-bottom:1px solid var(--line);margin-bottom:20px}
+.student-content>.pagehead h1{font-size:38px}
+.student-content .orders{max-width:960px}
+.student-content .order{border-radius:9px}
+
+/* Staff workspace: dark navigation, paper surfaces and compact management tables. */
+body[data-page="staff"]{background:#f1f2e9}
+.sidebar{background:var(--black);border:0;color:#f5f5ee;padding:28px 17px}
+.sidebar .logo{color:#f6f7eb;margin:0 0 40px 6px}
+.sidebar .logo .wordmark>span{color:var(--lime)}
+.sidebar .logo small{color:#aab29e}
+.sidebar .logo .mark{background:#f6f7ee}
+.sidebar .mark i{background:#c5cab8;border-color:#c5cab8}
+.sidebar .mark i:last-child{background:#9eb528;border-color:#9eb528}
+.sidebar .role{font-size:10px;letter-spacing:1px;color:#a6b09a;font-weight:700;margin-bottom:13px}
+.navigation{gap:4px}
+.navigation button{color:#c4cbbb;padding:11px 13px;gap:12px;font-weight:700;min-height:44px;border-radius:6px}
+.navigation button.active{color:var(--ink);background:var(--lime)}
+.navigation button:hover:not(.active){background:#343b30;color:white}
+.navigation .navicon{width:19px;text-align:center;font-size:18px;font-weight:400}
+.navigation .count{font-size:10px;background:#4b5b37;color:#d9ee8b}
+.navigation button.active .count{background:#b6cf3c;color:var(--ink)}
+.sidebottom{border-top:1px solid #434a3e;padding-top:18px}
+.sidebottom .staff-side-status{padding:0 12px 13px}
+.sidebottom .status-dot{color:#d3dac4;font-weight:400}
+.sidebottom .status-dot:before{background:var(--lime)}
+.sidebottom .status-dot.closed:before{background:#e58c62}
+.sidebottom button{display:flex;align-items:center;justify-content:space-between;color:#f5f5ef;padding:10px 12px}
+.sidebottom button:hover{background:#363d31}
+.sidebottom p{font-size:11px;color:#a2aa98;padding:6px 12px}
+.topbar{height:69px;background:#fffefa;border-bottom:1px solid #dce0d2}
+.topbar .crumb{font-size:13px;color:#838878}
+.topbar .crumb strong{color:var(--ink);font-weight:700}
+.topactions{gap:20px}
+.header-date{font-size:12px;color:#68715d}
+body[data-page="staff"] .content{padding:31px 30px 42px;max-width:1450px}
+body[data-page="staff"] .pagehead{margin-bottom:24px;align-items:flex-start}
+body[data-page="staff"] .pagehead h1{font-size:35px;letter-spacing:-1.3px}
+body[data-page="staff"] .pagehead p{font-size:13px;color:#68715f}
+body[data-page="staff"] .stats{gap:0;border:1px solid #d9ddce;background:var(--paper);border-radius:9px;overflow:hidden}
+.stat{padding:19px 19px 22px;border:0;border-right:1px solid var(--line);background:transparent;border-radius:0}
+.stat:last-child{border-right:0}
+.stat .label{margin-bottom:12px;font-size:12px;font-weight:700;color:#737b68}
+.stat .value{font-size:29px;font-weight:700;letter-spacing:-1.2px}
+.stat:nth-child(2){background:#e9f0d7}
+.panel{background:var(--paper);border-color:#d9ddce;border-radius:9px;padding:20px}
+.panel h2{font-size:19px;font-weight:700;margin-bottom:17px;letter-spacing:-.45px}
+.twocol{gap:18px}
+.chart{height:192px;border-color:#dfe2d4;border-radius:0;gap:12px;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#e9ebdf calc(25% - 1px),#e9ebdf 25%)}
+.chart-track{align-items:flex-end}
+.bar{background:#8da732;min-height:2px;border-radius:3px 3px 0 0}
+.chart-item small{font-size:10px;font-weight:700;color:#717867;background:var(--paper);padding:3px 0}
+.list-row{border-color:#e4e6d9}
+.tablewrap{border:1px solid #d7dacc;border-radius:9px;background:var(--paper)}
+.data th{color:#6a735d;background:#edf0e1;font-weight:700;font-size:11px;letter-spacing:.3px;text-align:left}
+.data th,.data td{padding:14px 15px;border-color:#e6e8dc}
+.data td{font-size:13px}
+.data tbody tr:hover{background:#f4f7ea}
+.data .actions{gap:6px}
+.badge{border-radius:4px;font-size:11px;font-weight:700;background:#ebeee2;color:#67705b}
+.badge.placed{background:#e6ecf1;color:#4b657b}.badge.preparing,.badge.low{background:#f5e9ca;color:#85621e}
+.badge.ready,.badge.collected,.badge.open{background:#e3ecd0;color:#586b21}
+.badge.out,.badge.cancelled{background:#f4e5dd;color:#a04c3b}
+.order{background:var(--paper);border-color:#d9ddce;box-shadow:none;border-radius:8px}
+.progress span{border-color:#e0e3d6}.progress span.done{border-color:#a9c928;color:#587117}
+.sectionhead h2{font-size:21px}
+.footer{color:#747a6c;border-color:#dfe1d5}
+dialog{background:var(--paper);border:1px solid #d5d9c9;border-radius:10px;box-shadow:0 20px 70px #22271c33}
+dialog::backdrop{background:#252a1f80}
+
+@media(max-width:1220px){
+ .student-topbar-inner{gap:20px;padding:0 24px}.student-navigation{gap:13px}.student-actions{gap:9px}.student-actions .profile-button>span:last-child{display:none}
+ .student-content{padding:24px}.menu-layout{gap:18px;grid-template-columns:minmax(0,1fr) 285px}.food-grid{gap:14px;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .food-body{padding:12px}.food-body h3{font-size:15px}.price{font-size:17px}
+}
+@media(max-width:1030px){
+ .student-topbar-inner{flex-wrap:wrap;gap:0;padding:14px 22px 0;min-height:0}.student-topbar .logo{order:1}.student-actions{order:2;margin-left:auto}.student-navigation{order:3;flex:0 0 100%;height:45px;gap:23px;overflow:auto;margin-top:6px}
+ .feature-copy{padding:24px}.feature-photo{min-height:205px}.menu-feature{min-height:205px}
+ .menu-layout{grid-template-columns:minmax(0,1fr) 265px}.food-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cart{top:131px}
+ .stat:nth-child(2){border-right:0}.stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:770px){
+ .auth{grid-template-columns:1fr}.auth-art{min-height:0;padding:19px 21px;display:block}.auth-copy{display:none}.auth-art .logo .wordmark{font-size:23px}.auth-art .logo .mark{width:27px;height:36px}
+ .auth-main{min-height:calc(100vh - 74px);padding:28px 22px;align-content:start}.auth-card h1{font-size:32px}
+ .student-topbar-inner{padding:11px 14px 0}.student-topbar .logo .wordmark{font-size:21px}.student-topbar .logo small{font-size:7px}
+ .student-topbar .logo .mark{width:24px;height:33px}.student-actions{gap:7px}.cart-nav{padding:8px 9px;font-size:12px}.cart-symbol{display:none}
+ .student-actions .profile-button .avatar{height:30px;width:30px;font-size:11px}.signout-nav{font-size:11px;padding:5px 0}
+ .student-navigation{height:43px;gap:18px}.student-navigation button{font-size:12px;padding:0 3px}.student-content{padding:16px 14px 28px}
+ .menu-feature{grid-template-columns:1fr;margin-bottom:25px;border-radius:7px;min-height:0}.feature-copy{padding:22px 20px}.feature-copy h1{font-size:45px;letter-spacing:-2.3px}.feature-location{font-size:10px;margin-bottom:10px}.feature-copy p{font-size:13px}.feature-bottom{margin-top:13px}.feature-photo{min-height:0;height:160px;background-position:50% 58%}
+ .menu-heading h2{font-size:21px}.menu-heading>span{font-size:10px;text-align:right}.menu-heading{margin-bottom:13px}
+ .menu-layout{grid-template-columns:1fr;gap:20px}.food-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.food-body{padding:11px;gap:6px}
+ .food-body h3{font-size:15px}.food-desc{font-size:11px;min-height:30px}.price{font-size:16px}.food-bottom button{padding:7px 8px;font-size:11px}.cart{position:static;padding:16px}.toolbar{flex-wrap:nowrap;gap:8px}.search{flex:1;min-width:0;font-size:12px}.filter{max-width:43%;font-size:11px}
+ .categories{gap:5px}.categories button{padding:8px 11px;font-size:11px}
+ .student-footer{padding:18px 14px;flex-wrap:wrap}.student-footer .status-dot{display:none}
+ .student-content>.pagehead h1{font-size:30px}.student-content>.pagehead{padding:3px 0 12px}
+ body[data-page="staff"] .content{padding:20px 14px}body[data-page="staff"] .pagehead h1{font-size:29px}
+ body[data-page="staff"] .stats{gap:0}.stat{padding:13px 12px}.stat .value{font-size:24px}.stat .label{font-size:11px}
+ .header-date{display:none}.topbar{height:59px}.panel{padding:16px}.data td,.data th{padding:11px 12px}
+ .sidebar{padding:23px 15px}.sidebar .role{margin-top:3px}
+}
+@media(max-width:370px){.student-topbar .logo .wordmark{font-size:18px}.student-topbar .logo{gap:6px}.student-actions{gap:5px}.student-actions .profile-button{display:none}.student-navigation{gap:12px}.student-navigation button{font-size:11px}.food-body h3{font-size:13px}.food-body{padding:9px}.food-bottom button{padding:6px}.feature-copy h1{font-size:39px}}
+
+@media(max-width:1030px){body[data-page="staff"] .stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
